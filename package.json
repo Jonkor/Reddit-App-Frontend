@@ -26,7 +26,8 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "storybook": "start-storybook -p 6006 -s public",
-    "build-storybook": "build-storybook -s public"
+    "build-storybook": "build-storybook -s public",
+    "deploy": "npm run build && aws s3 sync dist/ s3://frontendreact-testaws-typescript --delete"
   },
   "devDependencies": {
     "@types/react": "^18.3.0",
